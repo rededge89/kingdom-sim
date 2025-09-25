@@ -1,0 +1,11 @@
+[project]
+name = "kingdom-sim"
+version = "0.1.0"
+description = "Tiny deterministic tile-based simulation with a minimal Pygame viewer"
+authors = [{name = "Kingdom Sim Team"}]
+readme = "README.md"
+requires-python = ">=3.13"
+
+[tool.pyright]
+pythonVersion = "3.13"
+
